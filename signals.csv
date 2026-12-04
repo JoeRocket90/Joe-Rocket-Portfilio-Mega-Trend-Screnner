@@ -1,2 +1,28 @@
-status,reason
-skip,not target hour (Berlin 09/16)
+ticker,status,reason,theme,setup,last_bar,close,ema20,ema50,ema200,rsi14,vol,vol_ma20,trigger,stop
+MSFT,no_trade,kein Setup,,,,,,,,,,,,
+AAPL,no_trade,kein Setup,,,,,,,,,,,,
+AMZN,no_trade,kein Setup,,,,,,,,,,,,
+GOOGL,no_trade,kein Setup,,,,,,,,,,,,
+META,no_trade,kein Setup,,,,,,,,,,,,
+NVDA,no_trade,kein Setup,,,,,,,,,,,,
+AMD,no_trade,kein Setup,,,,,,,,,,,,
+AVGO,no_trade,kein Setup,,,,,,,,,,,,
+ASML,no_trade,kein Setup,,,,,,,,,,,,
+TSM,no_trade,kein Setup,,,,,,,,,,,,
+CRWD,no_trade,kein Setup,,,,,,,,,,,,
+PANW,signal,,Cybersecurity,Breakout (20T Hoch + Volumen),2026-12-03,461.9100036621094,371.4068194011651,363.3793231076995,310.2150948797203,73.99694763747323,20013300.0,9103500.0,Tagesschluss > 411.85 (Breakout über 20T-Hoch) UND Volumen > 1.2×MA20,Invalidation: Tagesschluss < 410.70 (EMA20/ATR-Stop)
+FTNT,no_trade,kein Setup,,,,,,,,,,,,
+ZS,signal,,Cybersecurity,Breakout (20T Hoch + Volumen),2026-12-03,302.75,234.10909596197723,218.65794676724832,195.16535817586097,77.9983039120461,6951800.0,4045470.0,Tagesschluss > 265.60 (Breakout über 20T-Hoch) UND Volumen > 1.2×MA20,Invalidation: Tagesschluss < 267.47 (EMA20/ATR-Stop)
+SYM,no_trade,kein Setup,,,,,,,,,,,,
+ISRG,no_trade,kein Setup,,,,,,,,,,,,
+TER,no_trade,kein Setup,,,,,,,,,,,,
+ROK,no_trade,kein Setup,,,,,,,,,,,,
+HON,no_trade,kein Setup,,,,,,,,,,,,
+ABB,skip,zu wenig Daten,,,,,,,,,,,,
+NEE,no_trade,kein Setup,,,,,,,,,,,,
+FSLR,no_trade,kein Setup,,,,,,,,,,,,
+ENPH,no_trade,kein Setup,,,,,,,,,,,,
+LMT,no_trade,kein Setup,,,,,,,,,,,,
+RTX,no_trade,kein Setup,,,,,,,,,,,,
+LLY,no_trade,kein Setup,,,,,,,,,,,,
+NVO,no_trade,kein Setup,,,,,,,,,,,,
