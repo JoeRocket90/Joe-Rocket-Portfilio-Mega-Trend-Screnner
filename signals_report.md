@@ -1,8 +1,7 @@
 # Megatrend Screener – Signale (Daily)
 
-**Zeitpunkt:** 2027-01-01 16:42 (Europe/Berlin)
+**Zeitpunkt:** 2027-01-01 17:35 (Europe/Berlin)
 
-**System:** Trendfilter (Close>EMA50 & EMA20>EMA50) + Pullback/Breakout/Newcomer-Radar
 
 
 **No trade** – Keine Setups erfüllen heute die Kriterien (Trendfilter + Trigger + Volumen) oder Daten sind nicht aktuell.
